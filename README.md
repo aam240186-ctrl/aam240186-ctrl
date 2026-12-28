@@ -49,3 +49,5 @@
   <img src="https://github-readme-stats.vercel.app/api?username=aam240186-ctrl&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aam240186-ctrl&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </div>
+
+<!-- Profile README activated -->
